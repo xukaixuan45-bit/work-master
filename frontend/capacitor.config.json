@@ -1,0 +1,28 @@
+{
+  "appId": "com.jiuhuwuyou.app",
+  "appName": "酒后无忧",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "allowNavigation": [
+      "http://10.0.2.2:8081/*",
+      "http://localhost:8081/*",
+      "http://192.168.1.199:8081/*",
+      "http://192.168.1.199:8081/*"
+    ]
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#1976d2",
+      "androidSplashResourceName": "splash",
+      "showSpinner": true,
+      "spinnerColor": "#ffffff"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#488AFF",
+      "sound": "jiuhouwuyou.mp3"
+    }
+  }
+}
